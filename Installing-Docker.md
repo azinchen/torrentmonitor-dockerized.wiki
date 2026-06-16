@@ -5,6 +5,10 @@
 > 💡 **Какой Docker нужен?** Для серверов и домашних NAS на Linux достаточно **Docker Engine**.
 > Для рабочих станций на Windows и macOS используется **Docker Desktop**.
 
+> 📦 **У вас Synology или QNAP?** Там Docker ставится не из консоли, а отдельным приложением
+> (Container Manager / Container Station) — и поддерживается **не на всех** моделях. Что делать в этом
+> случае, см. на странице **[Запуск на NAS (Synology, QNAP)](NAS-Synology-QNAP)**.
+
 ---
 
 ## Содержание

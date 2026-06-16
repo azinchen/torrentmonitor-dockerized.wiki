@@ -4,6 +4,7 @@
 
 **Установка и запуск**
 - [Установка Docker](Installing-Docker)
+- [Запуск на NAS (Synology, QNAP)](NAS-Synology-QNAP)
 - [Быстрый старт](Quick-Start)
 - [Запуск через docker run](Run-with-docker-run)
 - [Запуск через Docker Compose](Run-with-Docker-Compose)

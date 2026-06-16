@@ -26,6 +26,7 @@
 
 ### Установка и запуск
 - **[Установка Docker](Installing-Docker)** — все способы установить Docker.
+- **[Запуск на NAS (Synology, QNAP)](NAS-Synology-QNAP)** — есть ли Docker на вашем NAS и как быть, если его нет.
 - **[Быстрый старт](Quick-Start)** — минимальный рабочий пример.
 - **[Запуск через `docker run`](Run-with-docker-run)** — подробно про запуск одной командой.
 - **[Запуск через Docker Compose](Run-with-Docker-Compose)** — рекомендуемый способ для постоянной эксплуатации.
