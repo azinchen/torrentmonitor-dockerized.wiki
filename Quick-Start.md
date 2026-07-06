@@ -98,4 +98,3 @@ docker container logs -f torrentmonitor   # смотреть логи
 
 - ⚙️ Тонкая настройка через **[Переменные окружения](Environment-Variables)** (часовой пояс, расписание и т.д.).
 - 🧩 Удобнее управлять через **[Docker Compose](Run-with-Docker-Compose)** вместо длинных команд.
-- 📺 Связка с Sonarr — **[Интеграция с Sonarr](Sonarr-Integration)**.

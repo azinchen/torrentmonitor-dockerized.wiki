@@ -112,33 +112,6 @@ services:
 
 ---
 
-## Полный пример с интеграцией Sonarr
-
-```yaml
-services:
-  torrentmonitor:
-    container_name: torrentmonitor
-    image: alfonder/torrentmonitor:latest
-    restart: unless-stopped
-    ports:
-      - "8080:80"
-    volumes:
-      - ./torrents:/data/htdocs/torrents
-      - ./db:/data/htdocs/db
-      - /etc/localtime:/etc/localtime:ro
-    environment:
-      - PHP_TIMEZONE=Europe/Moscow
-      - CRON_TIMEOUT=15 8-23 * * *
-      - PHP_MEMORY_LIMIT=512M
-      - QBITTORRENT_CATEGORY=tv-sonarr
-      - PUID=1001
-      - PGID=1000
-```
-
-Подробнее про связку с Sonarr — на странице **[Интеграция с Sonarr](Sonarr-Integration)**.
-
----
-
 ## Обновление через Compose
 
 ```bash

@@ -121,7 +121,6 @@ docker container run -d \
   -e PHP_TIMEZONE="Europe/Moscow" \
   -e CRON_TIMEOUT="15 8-23 * * *" \
   -e PHP_MEMORY_LIMIT="512M" \
-  -e QBITTORRENT_CATEGORY="tv-sonarr" \
   -e PUID=1001 \
   -e PGID=1000 \
   alfonder/torrentmonitor
@@ -130,8 +129,7 @@ docker container run -d \
 В этом примере:
 - обновление выполняется в `15` минут каждого часа с `8:00` до `23:00`;
 - задан часовой пояс Москвы и синхронизировано время;
-- файлы создаются от имени пользователя с UID `1001` и GID `1000`;
-- включена интеграция с Sonarr через категорию `tv-sonarr`.
+- файлы создаются от имени пользователя с UID `1001` и GID `1000`.
 
 ---
 

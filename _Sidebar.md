@@ -15,7 +15,6 @@
 - [Настройка и использование](Configuration-and-Usage)
 
 **Сценарии**
-- [Интеграция с Sonarr](Sonarr-Integration)
 - [TOR + Transmission](TOR-and-Transmission)
 
 **Эксплуатация**

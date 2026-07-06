@@ -16,7 +16,6 @@
 | `NGINX_PORT` | `80` | Порт, который слушает Nginx **внутри** контейнера. |
 | `PUID` | — | UID пользователя, от имени которого создаются файлы. |
 | `PGID` | — | GID группы для файлов. |
-| `QBITTORRENT_CATEGORY` | — | Категория qBittorrent для интеграции с Sonarr. |
 
 ---
 
@@ -134,24 +133,6 @@ id -g    # ваш GID
 
 ---
 
-## QBITTORRENT_CATEGORY — интеграция с Sonarr
-
-Назначает категорию qBittorrent для всех загрузок, чтобы TorrentMonitor встраивался в связку
-Sonarr + qBittorrent:
-
-```bash
--e QBITTORRENT_CATEGORY="tv-sonarr"
-```
-
-При запуске контейнер автоматически прописывает эту категорию в конфигурацию qBittorrent-клиента
-внутри приложения. Если переменная не задана, категория из конфигурации удаляется.
-
-> ⚠️ При использовании этой переменной **обязательно отключите автообновление** в самом
-> TorrentMonitor — иначе обновление перезапишет настройку категории. Подробности — на странице
-> **[Интеграция с Sonarr](Sonarr-Integration)**.
-
----
-
 ## Пример со всеми переменными
 
 ### docker run
@@ -170,7 +151,6 @@ docker container run -d \
   -e NGINX_PORT="80" \
   -e PUID=1000 \
   -e PGID=1000 \
-  -e QBITTORRENT_CATEGORY="tv-sonarr" \
   alfonder/torrentmonitor
 ```
 
@@ -195,7 +175,6 @@ services:
       - NGINX_PORT=80
       - PUID=1000
       - PGID=1000
-      - QBITTORRENT_CATEGORY=tv-sonarr
 
 volumes:
   torrentfiles:

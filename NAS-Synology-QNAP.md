@@ -168,8 +168,7 @@ TorrentMonitor скачивает `.torrent`, кладёт его в папку,
 - `linuxserver/qbittorrent`
 
 Это даёт самую гибкую интеграцию. Пример связки нескольких контейнеров (в т.ч. с обходом блокировок
-через TOR) — на странице **[TorrentMonitor + TOR + Transmission](TOR-and-Transmission)** и
-**[Интеграция с Sonarr](Sonarr-Integration)**.
+через TOR) — на странице **[TorrentMonitor + TOR + Transmission](TOR-and-Transmission)**.
 
 ---
 
