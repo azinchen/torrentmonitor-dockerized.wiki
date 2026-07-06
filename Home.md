@@ -10,6 +10,10 @@
 > 📌 Если вам нужна краткая справка — смотрите [README](https://github.com/alfonder/torrentmonitor-dockerized/blob/master/README.md).
 > Эта вики предназначена для подробного изучения.
 
+> 📖 Здесь описан только **Docker-контейнер**. Документация самого приложения TorrentMonitor —
+> веб-интерфейс, настройки, поддерживаемые трекеры, торрент-клиенты, уведомления — находится в
+> **[Вики TorrentMonitor](https://github.com/ElizarovEugene/TorrentMonitor/wiki)**.
+
 ---
 
 ## С чего начать
@@ -34,7 +38,7 @@
 ### Конфигурация
 - **[Переменные окружения](Environment-Variables)** — полный справочник всех переменных.
 - **[Тома и постоянные данные](Volumes-and-Data)** — как не потерять базу и торренты.
-- **[Настройка и использование](Configuration-and-Usage)** — веб-интерфейс, клиенты, трекеры.
+- **[Настройка и использование](Configuration-and-Usage)** — первый вход, подключение клиентов из контейнера, расписание.
 
 ### Сценарии использования
 - **[TorrentMonitor + TOR + Transmission](TOR-and-Transmission)** — обход блокировок трекеров.
@@ -58,15 +62,8 @@ TorrentMonitor — это веб-приложение на PHP, которое:
 
 Контейнер собран на базе **Alpine Linux** с **Nginx** и **PHP 8.5**.
 
-### Поддерживаемые трекеры
-
-**Отслеживание обновлений тем:** anidub.com, animelayer.ru, baibako.tv, booktracker.org,
-casstudio.tv, hamsterstudio.org, kinozal.me, lostfilm.tv, newstudio.tv, nnmclub.to,
-pornolab.net, riperam.org, rustorka.com, rutor.info, **rutracker.org**, tfile.cc
-
-**Отслеживание групп релизов:** booktracker.org, nnm-club.ru, pornolab.net, rutracker.org, tfile.me
-
-**Парсинг лент:** baibako.tv, hamsterstudio.org, lostfilm.tv (+ собственное зеркало), newstudio.tv
+Список поддерживаемых трекеров и подробности о возможностях приложения — в
+**[Вики TorrentMonitor](https://github.com/ElizarovEugene/TorrentMonitor/wiki)**.
 
 ---
 

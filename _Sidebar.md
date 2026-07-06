@@ -21,3 +21,6 @@
 - [Обновление и обслуживание](Updating-and-Maintenance)
 - [Решение проблем](Troubleshooting)
 - [Платформы, теги, версии](Platforms-Tags-and-Versions)
+
+**Приложение**
+- [Вики TorrentMonitor](https://github.com/ElizarovEugene/TorrentMonitor/wiki)
