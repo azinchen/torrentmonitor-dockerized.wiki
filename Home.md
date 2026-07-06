@@ -69,6 +69,5 @@ TorrentMonitor — это веб-приложение на PHP, которое:
 
 ## Благодарности
 
-Особая благодарность [nawa](https://github.com/nawa) за создание оригинального проекта
-`torrentmonitor-dockerized`, который вдохновил на этот форк, и
-[Евгению Елизарову](https://github.com/ElizarovEugene) за само приложение TorrentMonitor.
+Особая благодарность [Евгению Елизарову](https://github.com/ElizarovEugene) за само приложение
+TorrentMonitor. Спасибо [nawa](https://github.com/nawa) за исходный проект `torrentmonitor-dockerized`.
